@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "CGP · Collecte avis IRPP",
-  "generated_at": "2026-12-09T20:46:32.668095+00:00",
+  "generated_at": "2026-12-10T22:30:59.180891+00:00",
   "collected": true,
   "source": "HubSpot · appartenance aux listes statiques, intersections calculées côté portail",
   "primary_axis": "cohort",
@@ -36,7 +36,7 @@
  ],
  "dedup": {
   "contacts": 2941,
-  "replies": 1953,
+  "replies": 1954,
   "avis": 1050,
   "decla": 101,
   "non_detectes": 274
@@ -265,98 +265,98 @@
     },
     {
      "day": 3,
-     "count": 100,
-     "share": 10.89
+     "count": 99,
+     "share": 10.78
     },
     {
      "day": 4,
-     "count": 159,
-     "share": 17.32
+     "count": 158,
+     "share": 17.21
     },
     {
      "day": 5,
-     "count": 186,
-     "share": 20.26
+     "count": 185,
+     "share": 20.15
     },
     {
      "day": 6,
-     "count": 206,
-     "share": 22.44
+     "count": 205,
+     "share": 22.33
     },
     {
      "day": 7,
-     "count": 229,
-     "share": 24.95
+     "count": 228,
+     "share": 24.84
     },
     {
      "day": 8,
-     "count": 239,
-     "share": 26.03
+     "count": 238,
+     "share": 25.93
     },
     {
      "day": 9,
-     "count": 253,
-     "share": 27.56
+     "count": 252,
+     "share": 27.45
     },
     {
      "day": 10,
-     "count": 266,
-     "share": 28.98
+     "count": 265,
+     "share": 28.87
     },
     {
      "day": 11,
-     "count": 292,
-     "share": 31.81
+     "count": 291,
+     "share": 31.7
     },
     {
      "day": 12,
-     "count": 301,
-     "share": 32.79
+     "count": 300,
+     "share": 32.68
     },
     {
      "day": 13,
+     "count": 310,
+     "share": 33.77
+    },
+    {
+     "day": 14,
      "count": 311,
      "share": 33.88
     },
     {
-     "day": 14,
-     "count": 312,
-     "share": 33.99
-    },
-    {
      "day": 15,
-     "count": 316,
-     "share": 34.42
+     "count": 315,
+     "share": 34.31
     },
     {
      "day": 16,
-     "count": 326,
-     "share": 35.51
+     "count": 325,
+     "share": 35.4
     },
     {
      "day": 17,
-     "count": 333,
-     "share": 36.27
+     "count": 332,
+     "share": 36.17
     },
     {
      "day": 18,
-     "count": 338,
-     "share": 36.82
+     "count": 337,
+     "share": 36.71
     },
     {
      "day": 19,
-     "count": 344,
-     "share": 37.47
+     "count": 343,
+     "share": 37.36
     },
     {
      "day": 20,
-     "count": 348,
-     "share": 37.91
+     "count": 347,
+     "share": 37.8
     },
     {
      "day": 21,
-     "count": 351,
-     "share": 38.24
+     "count": 350,
+     "share": 38.13
     }
    ]
   },
@@ -377,7 +377,7 @@
      "version": "A",
      "enrolled": 1000,
      "active": 0,
-     "replies": 568,
+     "replies": 569,
      "avis": 306,
      "decla": 30,
      "non_detectes": 70,
@@ -385,7 +385,7 @@
      "status": "TERMINE"
     }
    ],
-   "replies": 568,
+   "replies": 569,
    "reply_curve": [
     {
      "day": 0,
@@ -593,48 +593,48 @@
     },
     {
      "day": 13,
-     "count": 246,
-     "share": 28.64
+     "count": 245,
+     "share": 28.52
     },
     {
      "day": 14,
-     "count": 285,
-     "share": 33.18
+     "count": 284,
+     "share": 33.06
     },
     {
      "day": 15,
-     "count": 289,
-     "share": 33.64
+     "count": 288,
+     "share": 33.53
     },
     {
      "day": 16,
-     "count": 291,
-     "share": 33.88
+     "count": 290,
+     "share": 33.76
     },
     {
      "day": 17,
-     "count": 298,
-     "share": 34.69
+     "count": 297,
+     "share": 34.58
     },
     {
      "day": 18,
-     "count": 304,
-     "share": 35.39
+     "count": 303,
+     "share": 35.27
     },
     {
      "day": 19,
-     "count": 311,
-     "share": 36.2
+     "count": 310,
+     "share": 36.09
     },
     {
      "day": 20,
-     "count": 315,
-     "share": 36.67
+     "count": 314,
+     "share": 36.55
     },
     {
      "day": 21,
-     "count": 320,
-     "share": 37.25
+     "count": 319,
+     "share": 37.14
     }
    ]
   }
